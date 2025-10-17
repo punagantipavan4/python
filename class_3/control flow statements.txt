@@ -1,0 +1,25 @@
+file contains some more number of statements 
+function,class,variable are the staements in control flow statements
+while "execution" time based on condition we can choose the condition 
+condition flow 
+1.if    2.if else  3.if elif   4.if else elif 
+while iteartion flow based on condition statements every mintue 
+1.for   2. while 
+
+Syntax:-
+if conditional statements: 
+pass
+statement-1
+statements-2
+statements-3
+else:
+statements-1
+statemenst-2
+
+for loop Syntax
+for element in sequence :
+statement-1
+statement-2
+list:-group of elements
+
+range ([start],end,[step])  optional square brackets

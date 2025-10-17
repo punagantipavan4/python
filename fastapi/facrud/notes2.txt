@@ -1,0 +1,14 @@
+create -end point
+---------------------
+Usage:create new product
+Api Url:http://127.0.0.1:8000/Api
+Method type:post
+Required feilds:pname,price,quaninty
+Access type:public
+
+data validation 
+--------------------------------
+pname- required field and max lenght is 40char
+price- required field and min lenght is 100char
+quaninty-required field and min 1 and max 100
+info -required field

@@ -1,0 +1,6 @@
+[
+    {"eid": 101, "ename": "pavan", "avail": "true"},
+    {"eid": 102, "ename": "naveen", "avail": "false"},
+    {"eid": 103, "ename": "manoj", "avail": "true"},
+    {"eid": 104, "ename": "jashu", "avail": "false"}
+]

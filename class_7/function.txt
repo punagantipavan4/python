@@ -1,0 +1,17 @@
+=>name less function 
+=>no function 
+=>no def keyword
+=>no return keyword 
+=>exective lambda function or expression to assigned to one variable  
+=>no parathenis 
+
+
+LAMBDA arg-list :expression
+lambda based on normal function and lambda expression
+
+
+python inbuilt functions 
+1.map:-one function,one sequence  are exepecting in map function 
+2.filter:-one function ,one element of the sequence and return numbers and sequence are expecting in filter function 
+3.reduce:-
+4.

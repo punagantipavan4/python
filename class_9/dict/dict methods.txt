@@ -1,0 +1,16 @@
+dict 
+
+
+
+Update
+d.keys{}
+d.values
+d.items{}
+
+
+Delete
+d.pop item{}
+d.clear{}
+d.remove{}
+-indexing is not objectable
+-group of key value pair data is entity  

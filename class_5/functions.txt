@@ -1,0 +1,12 @@
+function works numberof types in python 
+inside program we can call method and outside program we can call function
+add(10,20,30)
+type error:add()take 0 argument but given but given 3;
+arrgumnets in four types are they are:-
+1.positinal argumnets
+2.def argumnets
+3.varaible length argumnets
+4.keyord argumnets 
+Function road map 
+function->inner function->recurisve function->name less function/ananymous function->lambda function 
+map function ->filter()function->decorator->generator

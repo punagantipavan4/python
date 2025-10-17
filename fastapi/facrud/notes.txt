@@ -1,0 +1,32 @@
+create
+--------------------
+Usage:Create new user
+Api url:http://127.0.0.1:8000
+Method type:Post
+Required files:uname,email,phonenumber
+Access type:Public
+
+Read
+--------------------------------
+Usage :fetch all users
+Api url:http://127.0.0.1:8000/update
+Method type:get
+Required type:None
+Access Type:Public
+
+Update
+----------------------- 
+Usage :update user by id
+Api url:http://127.0.0.1:8000/update
+Method type:UPdate
+Required type:None
+Access Type:Public
+
+Delete
+--------------------------
+Usage:delete user by uid
+Api URL:http://127.0.0.1:8000/delete/101
+Method type:Delete
+Required feilds:None
+Access type:public
+

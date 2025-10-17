@@ -1,0 +1,29 @@
+group of elements as one entity 
+duplicates are not allowed 
+allowed heterogenous
+indexing/insertion is not possbile 
+order not manitained 
+we can iterate using for loop 
+mutuable object 
+#create 
+s1=set{10} 
+s2={10,20,30,40}
+s1=s2.copy()
+#read
+print(s2) {20,30} duplicates are not allowed 
+
+
+
+#update 
+s2.add(30)
+s2.update(s3)
+s1.union(s2)
+s1.intersection(s2)
+s1.differenec(s2)
+s1.symmentric(s2)
+
+#delete
+s2.remove(x)
+s2.discard(x)
+s2.clear()
+s2.pop()
